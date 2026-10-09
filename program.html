@@ -26,6 +26,7 @@
     <nav class="drawer-links">
       <a href="index.html" class="drawer-link">Home</a>
       <a href="home2.html" class="drawer-link">Home 2</a>
+      <a href="about.html" class="drawer-link">About</a>
       <a href="program.html" class="drawer-link active">Program</a>
       <a href="mentors.html" class="drawer-link">Mentors</a>
       <a href="blog.html" class="drawer-link">Blog</a>
@@ -48,6 +49,7 @@
       <nav class="nav-links">
         <a href="index.html" class="nav-link">Home</a>
         <a href="home2.html" class="nav-link">Home 2</a>
+        <a href="about.html" class="nav-link">About</a>
         <a href="program.html" class="nav-link active">Program</a>
         <a href="mentors.html" class="nav-link">Mentors</a>
         <a href="blog.html" class="nav-link">Blog</a>
@@ -72,59 +74,168 @@
       <div class="container">
         <span class="eyebrow animate-on-scroll"><i class="ph-fill ph-path"></i> 12-week curriculum</span>
         <h1 class="animate-on-scroll">The Ventro <span class="gradient-text">Cohort Program</span></h1>
-        <p class="hero-lead animate-on-scroll delay-1" style="margin: 0 auto; max-width: 600px;">A 12-week intensive
-          curriculum designed to help you find product-market fit and raise your next round.</p>
+        <p class="hero-lead animate-on-scroll delay-1" style="margin: 0 auto var(--space-4); max-width: 600px;">A
+          12-week intensive curriculum designed to help you find product-market fit and raise your next round.</p>
+        <div class="hero-actions animate-on-scroll delay-2" style="justify-content: center;">
+          <a href="apply.html" class="btn btn-primary btn-lg">Apply Now <i class="ph ph-arrow-right btn-arrow"></i></a>
+          <a href="#journey" class="btn btn-outline btn-lg"><i class="ph ph-path"></i> See the journey</a>
+        </div>
       </div>
     </section>
 
-    <section class="section">
+    <!-- At-a-glance strip -->
+    <section class="band-plain band-tight">
+      <div class="container">
+        <div class="journey-glance animate-on-scroll">
+          <div><strong>12</strong><span>weeks, full-time</span></div>
+          <div><strong>3</strong><span>phases, 6 milestones</span></div>
+          <div><strong>4</strong><span>dedicated mentors per team</span></div>
+          <div><strong>1</strong><span>Demo Day, 300+ investors</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The 12-week cohort journey (timeline) -->
+    <section class="section" id="journey" style="scroll-margin-top: 80px;">
       <div class="container">
         <div class="section-header animate-on-scroll">
-          <span class="eyebrow"><i class="ph-fill ph-path"></i> Curriculum</span>
-          <h2>Program <span class="gradient-text">Phases</span></h2>
-          <p>Structured milestones to keep you focused on execution.</p>
+          <span class="eyebrow"><i class="ph-fill ph-path"></i> The cohort journey</span>
+          <h2>Twelve weeks, <span class="gradient-text">three phases</span></h2>
+          <p>Every week has a clear goal. Every phase ends with a milestone you have to hit before moving on.</p>
         </div>
 
-        <div class="phase-steps">
+        <!-- Week rail -->
+        <div class="week-rail animate-on-scroll" aria-hidden="true">
+          <span class="wk p1">1</span><span class="wk p1">2</span><span class="wk p1">3</span><span
+            class="wk p1 ms">4</span>
+          <span class="wk p2">5</span><span class="wk p2">6</span><span class="wk p2">7</span><span
+            class="wk p2 ms">8</span>
+          <span class="wk p3">9</span><span class="wk p3">10</span><span class="wk p3">11</span><span
+            class="wk p3 ms">12</span>
+        </div>
+
+        <div class="journey">
           <!-- Phase 1 -->
-          <div class="phase-step animate-on-scroll delay-1">
-            <div class="phase-step-num">1</div>
-            <div class="phase-step-body">
-              <span class="phase-step-weeks">Weeks 1&ndash;4</span>
-              <h3>Onboarding &amp; Build</h3>
-              <p>We start with a deep dive into your metrics and product roadmap. The goal is to establish a rigorous
-                weekly sprint cycle, talk to 100 users, and refine your core value proposition.</p>
+          <article class="journey-phase animate-on-scroll">
+            <div class="journey-marker"><span>01</span></div>
+            <div class="journey-card">
+              <div class="journey-head">
+                <div>
+                  <span class="journey-weeks"><i class="ph ph-calendar-blank"></i> Weeks 1&ndash;4</span>
+                  <h3>Onboarding &amp; Build</h3>
+                  <p>Deep dive into your metrics and roadmap, set a weekly sprint cycle, and talk to 100 users.</p>
+                </div>
+                <img src="assets/images/program-journey-build.jpg" alt="Founders working on their product">
+              </div>
+              <ol class="journey-weeks-list">
+                <li><b>Wk 1</b> Kickoff, metrics baseline &amp; mentor matching</li>
+                <li><b>Wk 2</b> Customer discovery sprint &mdash; 30 interviews</li>
+                <li><b>Wk 3</b> Value proposition &amp; roadmap reset</li>
+                <li><b>Wk 4</b> Ship one core improvement to production</li>
+              </ol>
+              <div class="journey-milestone">
+                <i class="ph-fill ph-flag-checkered"></i>
+                <div><strong>Milestone: Problem&ndash;solution fit</strong><span>100 user conversations logged and a
+                    validated roadmap signed off by your lead mentor.</span></div>
+              </div>
             </div>
-          </div>
+          </article>
 
           <!-- Phase 2 -->
-          <div class="phase-step animate-on-scroll delay-2">
-            <div class="phase-step-num">2</div>
-            <div class="phase-step-body">
-              <span class="phase-step-weeks">Weeks 5&ndash;8</span>
-              <h3>Mentorship &amp; Growth</h3>
-              <p>You'll be paired with 3-4 specialized mentors matching your industry and growth bottlenecks. Focus
-                shifts to scalable acquisition, optimizing unit economics, and executing GTM experiments.</p>
+          <article class="journey-phase animate-on-scroll">
+            <div class="journey-marker"><span>02</span></div>
+            <div class="journey-card">
+              <div class="journey-head">
+                <div>
+                  <span class="journey-weeks"><i class="ph ph-calendar-blank"></i> Weeks 5&ndash;8</span>
+                  <h3>Mentorship &amp; Growth</h3>
+                  <p>Paired with 3&ndash;4 specialist mentors, you run GTM experiments and tune unit economics.</p>
+                </div>
+                <img src="assets/images/program-journey-growth.jpg" alt="Team reviewing growth analytics">
+              </div>
+              <ol class="journey-weeks-list">
+                <li><b>Wk 5</b> Channel mapping &amp; first acquisition experiments</li>
+                <li><b>Wk 6</b> Pricing workshop &amp; packaging tests</li>
+                <li><b>Wk 7</b> Mid-program review with the partners</li>
+                <li><b>Wk 8</b> Double down on the winning channel</li>
+              </ol>
+              <div class="journey-milestone">
+                <i class="ph-fill ph-flag-checkered"></i>
+                <div><strong>Milestone: Repeatable growth</strong><span>One acquisition channel with a known CAC and
+                    week-over-week growth you can defend.</span></div>
+              </div>
             </div>
-          </div>
+          </article>
 
           <!-- Phase 3 -->
-          <div class="phase-step animate-on-scroll delay-3">
-            <div class="phase-step-num">3</div>
-            <div class="phase-step-body">
-              <span class="phase-step-weeks">Weeks 9&ndash;12</span>
-              <h3>Fundraise &amp; Demo Day</h3>
-              <p>Intensive pitch practice, refining your data room, and mock VC meetings. It culminates in Demo Day,
-                where you'll present to an audience of 300+ verified early-stage investors.</p>
+          <article class="journey-phase animate-on-scroll">
+            <div class="journey-marker"><span>03</span></div>
+            <div class="journey-card">
+              <div class="journey-head">
+                <div>
+                  <span class="journey-weeks"><i class="ph ph-calendar-blank"></i> Weeks 9&ndash;12</span>
+                  <h3>Fundraise &amp; Demo Day</h3>
+                  <p>Pitch practice, data-room prep and mock VC meetings, ending on stage in front of 300+ investors.</p>
+                </div>
+                <img src="assets/images/program-journey-raise.jpg" alt="Founder pitching to investors">
+              </div>
+              <ol class="journey-weeks-list">
+                <li><b>Wk 9</b> Narrative &amp; deck v1 with pitch coaches</li>
+                <li><b>Wk 10</b> Data room build &amp; mock partner meetings</li>
+                <li><b>Wk 11</b> Investor previews &amp; warm intros</li>
+                <li><b>Wk 12</b> Demo Day and follow-up meeting sprint</li>
+              </ol>
+              <div class="journey-milestone">
+                <i class="ph-fill ph-flag-checkered"></i>
+                <div><strong>Milestone: Round in motion</strong><span>Investor-ready deck, complete data room and a
+                    pipeline of first meetings booked from Demo Day.</span></div>
+              </div>
             </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- A week at Ventro -->
+    <section class="section band">
+      <div class="container">
+        <div class="section-header animate-on-scroll">
+          <span class="eyebrow"><i class="ph-fill ph-clock"></i> Weekly rhythm</span>
+          <h2>What a <span class="gradient-text">week</span> looks like</h2>
+          <p>The same cadence every week, so you spend your time building rather than sitting in meetings.</p>
+        </div>
+
+        <div class="week-rhythm animate-on-scroll delay-1">
+          <div class="rhythm-day">
+            <span class="rhythm-label">Mon</span>
+            <i class="ph-fill ph-chalkboard-teacher"></i>
+            <h4>Masterclass</h4>
+            <p>Set the week's goal, then a 60-minute tactical workshop from an operator.</p>
+          </div>
+          <div class="rhythm-day">
+            <span class="rhythm-label">Tue</span>
+            <i class="ph-fill ph-users-three"></i>
+            <h4>Mentor 1:1s</h4>
+            <p>Office hours with your matched mentors.</p>
+          </div>
+          <div class="rhythm-day">
+            <span class="rhythm-label">Wed&ndash;Thu</span>
+            <i class="ph-fill ph-hammer"></i>
+            <h4>Build day</h4>
+            <p>No meetings. Ship, sell and talk to users.</p>
+          </div>
+          <div class="rhythm-day">
+            <span class="rhythm-label">Fri</span>
+            <i class="ph-fill ph-chart-line-up"></i>
+            <h4>Demo &amp; metrics</h4>
+            <p>Share progress and numbers with partners and peers.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Weekly Masterclasses & Practical Workshops -->
-    <section class="section"
-      style="background-color: var(--surface-color); border-top: 1px solid var(--surface-border); border-bottom: 1px solid var(--surface-border);">
+    <section class="section">
       <div class="container">
         <div class="section-header animate-on-scroll">
           <span class="eyebrow"><i class="ph-fill ph-chalkboard-teacher"></i> Masterclasses</span>
@@ -157,7 +268,7 @@
                 alt="Pricing &amp; Unit Economics SaaS analytics dashboard">
               <div
                 style="position: absolute; top: 12px; left: 12px; right: 12px; display: flex; align-items: center; justify-content: space-between; z-index: 2;">
-                <span class="chip media-chip">Week 5</span>
+                <span class="chip media-chip">Week 6</span>
                 <span
                   style="background: rgba(9, 14, 23, 0.7); backdrop-filter: blur(8px); width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.2);">
                   <i class="ph-fill ph-chart-bar" style="font-size: 18px; color: #fff;"></i>
@@ -175,7 +286,7 @@
                 alt="Pitch Deck Storytelling presentation to investors">
               <div
                 style="position: absolute; top: 12px; left: 12px; right: 12px; display: flex; align-items: center; justify-content: space-between; z-index: 2;">
-                <span class="chip media-chip">Week 10</span>
+                <span class="chip media-chip">Week 9</span>
                 <span
                   style="background: rgba(9, 14, 23, 0.7); backdrop-filter: blur(8px); width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.2);">
                   <i class="ph-fill ph-presentation-chart" style="font-size: 18px; color: #fff;"></i>
@@ -184,111 +295,69 @@
             </div>
             <h3 style="font-size: var(--size-h4); margin-bottom: 8px;">Pitch Deck Storytelling</h3>
             <p style="font-size: var(--size-caption); margin: 0;">Crafting an unignorable seed deck story and surviving
-              aggressive VC Q&A sessions.</p>
+              aggressive VC Q&amp;A sessions.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section"
-      style="background-color: var(--surface-color); border-top: 1px solid var(--surface-border); border-bottom: 1px solid var(--surface-border);">
-      <div class="container text-center" style="text-align: center; max-width: 600px; margin: 0 auto;">
-        <h2 class="animate-on-scroll">Program <span
-            class="gradient-text">Benefits</span></h2>
-        <div class="card-grid animate-on-scroll delay-1"
-          style="grid-template-columns: 1fr 1fr; margin-top: var(--space-6);">
-          <div class="benefit-stat">
-            <h3 style="color: var(--color-accent); font-size: var(--size-h2); margin-bottom: 8px;">$150k</h3>
-            <p style="color: var(--color-secondary);">Standard SAFE Investment for 7%</p>
-          </div>
-          <div class="benefit-stat">
-            <h3 style="color: var(--color-accent); font-size: var(--size-h2); margin-bottom: 8px;">$1M+</h3>
-            <p style="color: var(--color-secondary);">Partner Perks (AWS, Stripe, etc.)</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Cohort Application Form & Selection Timeline -->
-    <section id="apply" class="section" style="scroll-margin-top: 80px;">
+    <!-- Founder outcomes -->
+    <section class="section band-plain">
       <div class="container">
         <div class="section-header animate-on-scroll">
-          <span class="eyebrow"><i class="ph-fill ph-paper-plane-tilt"></i> Apply</span>
-          <h2>Apply to <span class="gradient-text">Cohort 14</span></h2>
-          <p>Tell us about your team, your product, and the problem you're solving. Applications close October 31st.</p>
+          <span class="eyebrow"><i class="ph-fill ph-trophy"></i> Founder outcomes</span>
+          <h2>What you <span class="gradient-text">leave with</span></h2>
+          <p>On week 12 you walk out with these, not a certificate.</p>
         </div>
 
-        <div class="card animate-on-scroll delay-1"
-          style="max-width: 800px; margin: 0 auto; text-align: left; align-items: stretch;">
-          <form data-validate="true" action="https://formspree.io/f/placeholder_apply">
-            <div class="form-row">
-              <div class="form-group">
-                <label class="form-label">Founder Name</label>
-                <input type="text" class="form-control" name="founder_name" required>
-                <div class="error-message"></div>
-              </div>
-              <div class="form-group">
-                <label class="form-label">Email</label>
-                <input type="email" class="form-control" name="email" required>
-                <div class="error-message"></div>
-              </div>
-            </div>
+        <div class="outcome-grid animate-on-scroll delay-1">
+          <div class="outcome-item">
+            <span class="outcome-num">$150K</span>
+            <h4>Capital in the bank</h4>
+            <p>Standard SAFE investment for 7%, wired in week 1.</p>
+          </div>
+          <div class="outcome-item">
+            <span class="outcome-num">92%</span>
+            <h4>Follow-on funding</h4>
+            <p>Of teams raise a round within 6 months of Demo Day.</p>
+          </div>
+          <div class="outcome-item">
+            <span class="outcome-num">3.1&times;</span>
+            <h4>Revenue growth</h4>
+            <p>Median growth in revenue across the 12 weeks.</p>
+          </div>
+          <div class="outcome-item">
+            <span class="outcome-num">$1M+</span>
+            <h4>Partner perks</h4>
+            <p>Credits from AWS, Stripe, HubSpot and 40+ others.</p>
+          </div>
+          <div class="outcome-item">
+            <span class="outcome-num">Lifetime</span>
+            <h4>Alumni network</h4>
+            <p>250+ founders and 85 mentors, available after you graduate.</p>
+          </div>
+          <div class="outcome-item">
+            <span class="outcome-num">1</span>
+            <h4>Investor-ready raise</h4>
+            <p>A finished deck, a complete data room and a pipeline of investor meetings.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            <div class="form-row">
-              <div class="form-group">
-                <label class="form-label">Startup Name</label>
-                <input type="text" class="form-control" name="startup_name" required>
-                <div class="error-message"></div>
-              </div>
-              <div class="form-group">
-                <label class="form-label">Website / Deck Link</label>
-                <input type="url" class="form-control" name="website_link" required>
-                <div class="error-message"></div>
-              </div>
-            </div>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label class="form-label">Startup Stage</label>
-                <select class="form-control" name="stage" required>
-                  <option value="">Select Stage...</option>
-                  <option value="Idea">Idea / Pre-Product</option>
-                  <option value="MVP">MVP built</option>
-                  <option value="Revenue">Early Revenue</option>
-                  <option value="Seed">Seed Stage</option>
-                </select>
-                <div class="error-message"></div>
-              </div>
-              <div class="form-group">
-                <label class="form-label">Team Size</label>
-                <select class="form-control" name="team_size" required>
-                  <option value="">Select Size...</option>
-                  <option value="1">Solo Founder</option>
-                  <option value="2-5">2 - 5</option>
-                  <option value="6-10">6 - 10</option>
-                  <option value="11+">11+</option>
-                </select>
-                <div class="error-message"></div>
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label class="form-label">Industry / Category</label>
-              <input type="text" class="form-control" name="industry" required
-                placeholder="e.g. B2B SaaS, FinTech, HealthTech">
-              <div class="error-message"></div>
-            </div>
-
-            <div class="form-group">
-              <label class="form-label">One-line Pitch</label>
-              <input type="text" class="form-control" name="pitch" required
-                placeholder="What do you do in 50 words or less?">
-              <div class="error-message"></div>
-            </div>
-
-            <button type="submit" class="btn btn-primary"
-              style="padding: 16px 32px; font-size: 18px; margin-top: var(--space-4);">Submit Application</button>
-          </form>
+    <!-- Apply CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-panel animate-on-scroll">
+          <img class="cta-bg" src="assets/images/program-cta-background.jpg" alt="" aria-hidden="true">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> Cohort 14</span>
+          <h2>Ready to start <span class="gradient-text">week one?</span></h2>
+          <p>Applications close October 31st. The process, eligibility, key dates and the form are all on one page.
+          </p>
+          <div class="cta-actions">
+            <a href="apply.html" class="btn btn-primary btn-lg">Apply Now <i class="ph ph-arrow-right btn-arrow"></i></a>
+            <a href="about.html" class="btn btn-outline btn-lg">About Ventro</a>
+          </div>
         </div>
       </div>
     </section>
@@ -312,7 +381,7 @@
           <div class="footer-links">
             <a href="program.html" class="footer-link">Curriculum</a>
             <a href="mentors.html" class="footer-link">Mentors</a>
-            <a href="program.html#apply" class="footer-link">Apply Now</a>
+            <a href="apply.html" class="footer-link">Apply Now</a>
           </div>
         </div>
         <div class="footer-col">
